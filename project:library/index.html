@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigiRead</title>
+    <link
+      href="https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="navbar">
+        <div class="logo"><i class="bx bx-book-library"></i> DigiLibrary</div>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home">Home</a></li>
+          <li class="nav-item"><a href="#main">Library</a></li>
+        </ul>
+        <button class="theme-toggle-btn"><i class="theme-icon bx bx-sun"></i></button>
+      </nav>
+      <div class="home-section">
+        <h1 class="title">DigiLibrary</h1>
+        <p class="description">A beautfully designed digital library. You can add books, mark as read and delete</p>
+        <a href="#main"><button class="btn">Go to Library</button></a>
+      </div>
+    </header>
+    <main id="main">
+        <h2 class="main-title">Library</h2>
+      <div class="container">
+        <div class="add-card">
+          <button class="add-btn btn">+</button>
+          <span>Add</span>
+        </div>
+      </div>
+      <dialog class="modal">
+        <i class='bx  bx-x'></i> 
+        <h2>Enter details of the book</h2>
+        <form class="book-info" method="dialog">
+          <label for="title" id="main-label">Title:</label>
+          <input type="text" name="title" id="title" required minlength="5">
+          <label for="author" id="main-label">Author:</label>
+          <input type="text" name="author" id="author" required minlength="5">
+          <label for="pages" id="main-label">Number of pages:</label>
+          <input type="number" name="pages" id="pages" required min="1">
+          <label for="url">Image url</label>
+          <input type="url" name="url" id="url" required>
+          <label id="main-label">Have you read it?</label>
+          <div class="radios">
+            <div><input type="radio" name="read" id="read-yes" value="true"><label for="read-yes">Yes</label></div>
+            <div><input type="radio" name="read" id="read-no" value="false"><label for="read-no">No</label></div>
+          </div>
+          <input class="btn form-btn" type="submit" value="Add">
+        </form>
+      </dialog>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
